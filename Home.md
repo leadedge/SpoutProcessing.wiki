@@ -1,3 +1,1 @@
-Welcome to the SpoutProcessing wiki!
-
-Needs to be filled with content...
+For more information about Spout visit [spout.zeal.co](http://spout.zeal.co)
