@@ -1,4 +1,4 @@
-* Adjust build.properties and library.properties
+* Adjust build.properties and library.properties 
     increment 'library.version=n' to 'library.version=n+1'
     change 'library.prettyVersion=x.y.z'
 * commit version to local repository.
