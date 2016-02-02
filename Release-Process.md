@@ -1,6 +1,6 @@
 * Adjust build.properties and library.properties
-**  increment 'library.version=n' to 'library.version=n+1'
-**  change 'library.prettyVersion=x.y.z'
+    increment 'library.version=n' to 'library.version=n+1'
+    change 'library.prettyVersion=x.y.z'
 * commit version to local repository.
 * Remove Tag 'latest' inside SourceTree
 * push to remote origin -> this removes the tag on github, too.
