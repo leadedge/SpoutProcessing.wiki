@@ -7,5 +7,5 @@
 * Create Tag 'latest' inside SourceTree for the current release commit.
 * push to remote origin -> this add's the tag again and the 'Latest Release' references again an existing taged commit.
 * edit 'Latest Release' on Github and add the following two files:
-** rename library.properties to 'spout.txt' inside the processing spout library folder and replace it with the current one
-** zip the processing spout library folder and replace it with the current one
+ + rename library.properties to 'spout.txt' inside the processing spout library folder and replace it with the current one
+ + zip the processing spout library folder and replace it with the current one
